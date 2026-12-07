@@ -1,0 +1,208 @@
+{
+ "_안내": "발행이 끝난 항목의 done을 true로 바꾸고 date(YYYY-MM-DD)와 url(게시물 주소, 선택)을 적은 뒤 Commit하면 1~2분 뒤 페이지에 「발행 완료」로 표시됩니다. 병원 확인이 끝난 요청은 confirmed에서 같은 방법으로 표시합니다.",
+ "updated": "2026-12-07",
+ "published": {
+  "C28": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "RL01": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C29": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C30": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C31": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C32": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C33": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "S1213": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "고정 교체": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C34": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C35": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C36": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "S1220": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C37": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C38": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C39": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "S1227": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C40": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C41": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C42": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "S0110": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C43": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C44": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C45": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "S0117": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  }
+ },
+ "confirmed": {
+  "R01": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R02": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R03": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R04": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R05": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R06": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R07": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R08": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R09": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R10": {
+   "done": false,
+   "date": "",
+   "note": ""
+  }
+ }
+}
