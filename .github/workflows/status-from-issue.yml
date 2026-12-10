@@ -1,0 +1,47 @@
+name: 상태 보고 반영 (이슈 → status.json)
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: status-json
+  cancel-in-progress: false
+jobs:
+  apply:
+    if: contains(github.event.issue.labels.*.name, 'status')
+    runs-on: ubuntu-latest
+    steps:
+      - name: 권한 확인 (저장소 관리자·협업자만)
+        if: ${{ !contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} -b "저장소 협업자만 상태를 바꿀 수 있습니다. 관리자에게 요청해 주세요."
+          gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }}
+          exit 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@v4
+      - id: apply
+        run: python3 scripts/status_from_issue.py
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+      - name: 커밋
+        run: |
+          git config user.name "status-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dec/status.json
+          git diff --cached --quiet && exit 0
+          git commit -m "status: ${{ steps.apply.outputs.summary }} (#${{ github.event.issue.number }})"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: 이슈 닫기
+        if: always()
+        run: |
+          if [ "${{ steps.apply.outcome }}" = "success" ]; then
+            gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} -b "반영했습니다: ${{ steps.apply.outputs.summary }}. 1~2분 뒤 https://medihim.github.io/serene-plan/dec/ 에 표시됩니다."
+          else
+            gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} -b "반영하지 못했습니다. Actions 실행 기록의 오류 내용을 확인해 주세요."
+          fi
+          gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}

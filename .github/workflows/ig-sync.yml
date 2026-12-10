@@ -1,0 +1,28 @@
+name: 인스타그램 발행 자동 확인
+on:
+  schedule:
+    - cron: '23 * * * *'   # 매시 23분 (GitHub 사정으로 늦어질 수 있음)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: status-json
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: sync
+        run: python3 scripts/ig_sync.py
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - name: 커밋
+        if: steps.sync.outputs.changed != ''
+        run: |
+          git config user.name "status-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dec/status.json
+          git commit -m "status: 인스타그램 자동 확인 ${{ steps.sync.outputs.changed }}"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

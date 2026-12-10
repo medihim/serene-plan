@@ -1,12 +1,12 @@
 {
- "_안내": "발행이 끝난 항목의 done을 true로 바꾸고 date(YYYY-MM-DD)와 url(게시물 주소, 선택)을 적은 뒤 Commit하면 1~2분 뒤 페이지에 「발행 완료」로 표시됩니다. 병원 확인이 끝난 요청은 confirmed에서 같은 방법으로 표시합니다.",
- "updated": "2026-12-07",
+ "_안내": "자동: 인스타그램 자동 확인(매시) 또는 페이지의 「완료 보고」 버튼(GitHub 이슈)으로 바뀝니다. 직접 고칠 때는 done을 true로, date(YYYY-MM-DD)와 url(선택)을 적고 Commit하세요.",
+ "updated": "2026-12-11",
  "published": {
   "C28": {
-   "done": false,
-   "date": "",
+   "done": true,
+   "date": "2026-12-10",
    "url": "",
-   "note": ""
+   "note": "첫 게시 (12/11 보고, 게시물 주소 추가 필요)"
   },
   "RL01": {
    "done": false,
