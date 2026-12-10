@@ -1,11 +1,15 @@
 # 인스타그램 게시물·스토리를 읽어 dec/status.json의 발행 완료를 자동으로 표시합니다.
-# 필요: 저장소 Secrets IG_ACCESS_TOKEN (instagram_basic 권한), IG_USER_ID (인스타 비즈니스 계정 ID)
+# 필요: 저장소 Secrets IG_ACCESS_TOKEN (+ Facebook 로그인 토큰이면 IG_USER_ID)
 import json, os, re, sys, unicodedata, datetime, urllib.request, urllib.parse
 
-TOKEN, UID = os.environ.get('IG_ACCESS_TOKEN', ''), os.environ.get('IG_USER_ID', '')
-if not TOKEN or not UID:
-    print('IG_ACCESS_TOKEN / IG_USER_ID가 없어 건너뜁니다 (수동 보고만 사용).'); sys.exit(0)
-API = 'https://graph.facebook.com/v21.0'
+TOKEN, UID = os.environ.get('IG_ACCESS_TOKEN', '').strip(), os.environ.get('IG_USER_ID', '').strip()
+if not TOKEN:
+    print('IG_ACCESS_TOKEN이 없어 건너뜁니다 (수동 보고만 사용).'); sys.exit(0)
+# Facebook 로그인 토큰(시스템 사용자 등) = IG_USER_ID 필요 / Instagram 로그인 토큰(IGAA…) = IG_USER_ID 없이 me
+if TOKEN.startswith('IG') or not UID:
+    API, UID = 'https://graph.instagram.com/v21.0', 'me'
+else:
+    API = 'https://graph.facebook.com/v21.0'
 
 def get(path, **q):
     q['access_token'] = TOKEN
