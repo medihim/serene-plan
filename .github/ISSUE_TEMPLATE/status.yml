@@ -1,0 +1,72 @@
+name: 발행 완료 / 확인 완료 보고
+description: 12월 발행안(dec/) 페이지의 상태를 바꿉니다. 제출하면 1~2분 뒤 페이지에 반영되고 이 이슈는 자동으로 닫힙니다.
+title: "[상태] "
+labels: ["status"]
+body:
+  - type: dropdown
+    id: code
+    attributes:
+      label: 코드
+      description: 게시물(C28, RL01, S1213, 고정 교체 …) 또는 병원 확인 요청(R01~R10)
+      options:
+        - "C28"
+        - "RL01"
+        - "C29"
+        - "C30"
+        - "C31"
+        - "C32"
+        - "C33"
+        - "S1213"
+        - "고정 교체"
+        - "C34"
+        - "C35"
+        - "C36"
+        - "S1220"
+        - "C37"
+        - "C38"
+        - "C39"
+        - "S1227"
+        - "C40"
+        - "C41"
+        - "C42"
+        - "S0110"
+        - "C43"
+        - "C44"
+        - "C45"
+        - "S0117"
+        - "R01"
+        - "R02"
+        - "R03"
+        - "R04"
+        - "R05"
+        - "R06"
+        - "R07"
+        - "R08"
+        - "R09"
+        - "R10"
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: 처리
+      options:
+        - "완료"
+        - "되돌리기 (미완료로)"
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 날짜 (YYYY-MM-DD)
+      description: 실제 게시일 또는 확인일. 비우면 제출한 날(한국 시간)
+      placeholder: "2026-12-10"
+  - type: input
+    id: url
+    attributes:
+      label: 게시물 주소 (선택)
+      placeholder: "https://www.instagram.com/p/..."
+  - type: input
+    id: note
+    attributes:
+      label: 메모 (선택)
