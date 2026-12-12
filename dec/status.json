@@ -1,215 +1,215 @@
 {
-  "_안내": "자동: 인스타그램 자동 확인(매시) 또는 페이지의 「완료 보고」 버튼(GitHub 이슈)으로 바뀝니다. 직접 고칠 때는 done을 true로, date(YYYY-MM-DD)와 url(선택)을 적고 Commit하세요.",
-  "updated": "2026-12-12",
-  "published": {
-    "C28": {
-      "done": true,
-      "date": "2026-12-10",
-      "url": "https://www.instagram.com/p/DgxYExhj4YJ/",
-      "note": "첫 게시"
-    },
-    "RL01": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C29": {
-      "done": true,
-      "date": "2026-12-12",
-      "url": "https://www.instagram.com/p/Dg1uMbgCGK0/",
-      "note": "12/12 일본어 검수본으로 재게시(자동 등록) · 이전 게시물 /p/Dg1lwPNkRIE/ 보관 처리",
-      "by": "auto"
-    },
-    "C30": {
-      "done": true,
-      "date": "2026-12-12",
-      "url": "https://www.instagram.com/p/Dg1uRmWDAbO/",
-      "note": "12/12 일본어 검수본으로 재게시(자동 등록) · 이전 게시물 /p/Dg1l46mkb6z/ 보관 처리",
-      "by": "auto"
-    },
-    "C31": {
-      "done": true,
-      "date": "2026-12-12",
-      "url": "https://www.instagram.com/p/Dg1uVvbm5o8/",
-      "note": "12/12 일본어 검수본으로 재게시(자동 등록) · 이전 게시물 /p/Dg1mAGLkQph/ 보관 처리",
-      "by": "auto"
-    },
-    "C32": {
-      "done": true,
-      "date": "2026-12-12",
-      "url": "https://www.instagram.com/p/Dg1mLvnsE3y/",
-      "note": "고정 1번",
-      "by": "manual"
-    },
-    "C33": {
-      "done": true,
-      "date": "2026-12-12",
-      "url": "https://www.instagram.com/p/Dg1mSNIs4fw/",
-      "note": "고정 3번",
-      "by": "manual"
-    },
-    "S1213": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "고정 교체": {
-      "done": true,
-      "date": "2026-12-12",
-      "url": "",
-      "note": "C32 · 기존 「セリンが選ばれる理由」 · C33 고정 확인 (12/12 화면)",
-      "by": "manual"
-    },
-    "C34": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C35": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C36": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "S1220": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C37": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C38": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C39": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "S1227": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C40": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C41": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C42": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "S0110": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C43": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C44": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    },
-    "C45": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": "",
-      "by": "issue"
-    },
-    "S0117": {
-      "done": false,
-      "date": "",
-      "url": "",
-      "note": ""
-    }
+ "_안내": "자동: 인스타그램 자동 확인(매시) 또는 페이지의 「완료 보고」 버튼(GitHub 이슈)으로 바뀝니다. 직접 고칠 때는 done을 true로, date(YYYY-MM-DD)와 url(선택)을 적고 Commit하세요.",
+ "updated": "2026-12-12",
+ "published": {
+  "C28": {
+   "done": true,
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/p/DgxYExhj4YJ/",
+   "note": "첫 게시"
   },
-  "confirmed": {
-    "R01": {
-      "done": false,
-      "date": "",
-      "note": ""
-    },
-    "R02": {
-      "done": false,
-      "date": "",
-      "note": ""
-    },
-    "R03": {
-      "done": false,
-      "date": "",
-      "note": ""
-    },
-    "R04": {
-      "done": false,
-      "date": "",
-      "note": ""
-    },
-    "R05": {
-      "done": false,
-      "date": "",
-      "note": ""
-    },
-    "R06": {
-      "done": false,
-      "date": "",
-      "note": ""
-    },
-    "R07": {
-      "done": false,
-      "date": "",
-      "note": ""
-    },
-    "R08": {
-      "done": false,
-      "date": "",
-      "note": ""
-    },
-    "R09": {
-      "done": false,
-      "date": "",
-      "note": ""
-    },
-    "R10": {
-      "done": false,
-      "date": "",
-      "note": ""
-    }
+  "RL01": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C29": {
+   "done": true,
+   "date": "2026-12-12",
+   "url": "https://www.instagram.com/p/Dg1uMbgCGK0/",
+   "note": "12/12 일본어 검수본으로 재게시(자동 등록) · 이전 게시물 /p/Dg1lwPNkRIE/ 보관 처리",
+   "by": "auto"
+  },
+  "C30": {
+   "done": true,
+   "date": "2026-12-12",
+   "url": "https://www.instagram.com/p/Dg1uRmWDAbO/",
+   "note": "12/12 일본어 검수본으로 재게시(자동 등록) · 이전 게시물 /p/Dg1l46mkb6z/ 보관 처리",
+   "by": "auto"
+  },
+  "C31": {
+   "done": true,
+   "date": "2026-12-12",
+   "url": "https://www.instagram.com/p/Dg1uVvbm5o8/",
+   "note": "12/12 일본어 검수본으로 재게시(자동 등록) · 이전 게시물 /p/Dg1mAGLkQph/ 보관 처리",
+   "by": "auto"
+  },
+  "C32": {
+   "done": true,
+   "date": "2026-12-12",
+   "url": "https://www.instagram.com/p/Dg1mLvnsE3y/",
+   "note": "고정 1번",
+   "by": "manual"
+  },
+  "C33": {
+   "done": true,
+   "date": "2026-12-12",
+   "url": "https://www.instagram.com/p/Dg1mSNIs4fw/",
+   "note": "고정 3번",
+   "by": "manual"
+  },
+  "S1213": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "고정 교체": {
+   "done": true,
+   "date": "2026-12-12",
+   "url": "",
+   "note": "C32 · 기존 「セリンが選ばれる理由」 · C33 고정 확인 (12/12 화면)",
+   "by": "manual"
+  },
+  "C34": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C35": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C36": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "S1220": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C37": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C38": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C39": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "S1227": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C40": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C41": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C42": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "S0110": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C43": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C44": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
+  },
+  "C45": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": "",
+   "by": "issue"
+  },
+  "S0117": {
+   "done": false,
+   "date": "",
+   "url": "",
+   "note": ""
   }
+ },
+ "confirmed": {
+  "R01": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R02": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R03": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R04": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R05": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R06": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R07": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R08": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R09": {
+   "done": false,
+   "date": "",
+   "note": ""
+  },
+  "R10": {
+   "done": false,
+   "date": "",
+   "note": ""
+  }
+ }
 }
