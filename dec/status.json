@@ -1,6 +1,6 @@
 {
  "_안내": "자동: 인스타그램 자동 확인(매시) 또는 페이지의 「완료 보고」 버튼(GitHub 이슈)으로 바뀝니다. 직접 고칠 때는 done을 true로, date(YYYY-MM-DD)와 url(선택)을 적고 Commit하세요.",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "published": {
   "C28": {
    "done": true,
@@ -15,34 +15,39 @@
    "note": ""
   },
   "C29": {
-   "done": false,
-   "date": "",
+   "done": true,
+   "date": "2026-12-12",
    "url": "",
-   "note": ""
+   "note": "12/13 예정에서 하루 앞당겨 게시",
+   "by": "manual"
   },
   "C30": {
-   "done": false,
-   "date": "",
+   "done": true,
+   "date": "2026-12-12",
    "url": "",
-   "note": ""
+   "note": "12/13 예정에서 하루 앞당겨 게시 · 확인 필요: 표지 제목이 くすみ로 들어감(毛穴여야 함)",
+   "by": "manual"
   },
   "C31": {
-   "done": false,
-   "date": "",
+   "done": true,
+   "date": "2026-12-12",
    "url": "",
-   "note": ""
+   "note": "12/13 예정에서 하루 앞당겨 게시",
+   "by": "manual"
   },
   "C32": {
-   "done": false,
-   "date": "",
+   "done": true,
+   "date": "2026-12-12",
    "url": "",
-   "note": ""
+   "note": "고정 1번",
+   "by": "manual"
   },
   "C33": {
-   "done": false,
-   "date": "",
+   "done": true,
+   "date": "2026-12-12",
    "url": "",
-   "note": ""
+   "note": "고정 3번",
+   "by": "manual"
   },
   "S1213": {
    "done": false,
@@ -51,10 +56,11 @@
    "note": ""
   },
   "고정 교체": {
-   "done": false,
-   "date": "",
+   "done": true,
+   "date": "2026-12-12",
    "url": "",
-   "note": ""
+   "note": "C32 · 기존 「セリンが選ばれる理由」 · C33 고정 확인 (12/12 화면)",
+   "by": "manual"
   },
   "C34": {
    "done": false,
