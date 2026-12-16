@@ -1,6 +1,6 @@
 {
  "_안내": "자동: 인스타그램 자동 확인(매시) 또는 페이지의 「완료 보고」 버튼(GitHub 이슈)으로 바뀝니다. 직접 고칠 때는 done을 true로, date(YYYY-MM-DD)와 url(선택)을 적고 Commit하세요.",
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "published": {
   "C28": {
    "done": true,
@@ -50,10 +50,11 @@
    "by": "manual"
   },
   "S1213": {
-   "done": false,
-   "date": "",
-   "url": "",
-   "note": ""
+   "done": true,
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/sereneclinic_jp/",
+   "note": "모션 인트로 + C29~C33 공유 스토리 게시, 고민 하이라이트 3개 신설(12/16 재제작 커버). 프로필 하이라이트 순서 확인: 相談の流れ → LINE相談 → たるみ・ハリ → 毛穴・肌質 → くすみ・赤み → 院長 → Q&A → アクセス",
+   "by": "manual"
   },
   "고정 교체": {
    "done": true,
