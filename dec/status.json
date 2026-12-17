@@ -1,6 +1,6 @@
 {
  "_안내": "자동: 인스타그램 자동 확인(매시) 또는 페이지의 「완료 보고」 버튼(GitHub 이슈)으로 바뀝니다. 직접 고칠 때는 done을 true로, date(YYYY-MM-DD)와 url(선택)을 적고 Commit하세요.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "published": {
   "C28": {
    "done": true,
@@ -64,22 +64,25 @@
    "by": "manual"
   },
   "C34": {
-   "done": false,
-   "date": "",
-   "url": "",
-   "note": ""
+   "done": true,
+   "date": "2026-12-18",
+   "url": "https://www.instagram.com/p/DhDg3D7m6o0/",
+   "note": "12/18 최종 검수본 자동 등록 (계획 12/20보다 이틀 앞당김). 캡션 고지: 표지 AI + 유형 사진 본인 동의",
+   "by": "auto"
   },
   "C35": {
-   "done": false,
-   "date": "",
-   "url": "",
-   "note": ""
+   "done": true,
+   "date": "2026-12-18",
+   "url": "https://www.instagram.com/p/DhDg81XFKYQ/",
+   "note": "12/18 최종 검수본 자동 등록 (계획 12/20보다 이틀 앞당김). 캡션 고지: 표지 AI + 유형 사진 본인 동의",
+   "by": "auto"
   },
   "C36": {
-   "done": false,
-   "date": "",
-   "url": "",
-   "note": ""
+   "done": true,
+   "date": "2026-12-18",
+   "url": "https://www.instagram.com/p/DhDhC6qmz3n/",
+   "note": "12/18 최종 검수본 자동 등록 (계획 12/20보다 이틀 앞당김). 캡션 고지: 표지 AI + 유형 사진 본인 동의",
+   "by": "auto"
   },
   "S1220": {
    "done": false,
